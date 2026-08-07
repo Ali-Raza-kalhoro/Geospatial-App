@@ -1,5 +1,3 @@
-Here is a professional GitHub-ready `README.md` for your **Geospatial App** Flutter project.
-
 # 🌍 Geospatial App
 
 A Flutter-based **geospatial application** designed to work with location-based data, maps, coordinates, and geographic information.
